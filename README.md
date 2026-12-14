@@ -1,6 +1,6 @@
 # shulkerdrop
 
-Envía fotos, archivos y mensajes entre tu ordenador y tu móvil por el wifi de casa.
+Envía fotos, archivos y mensajes entre tus dispositovs (Windows o Android [por el momento!]) por el wifi de casa.
 
 ## Descargar
 
